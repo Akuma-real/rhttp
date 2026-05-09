@@ -1549,8 +1549,10 @@ dependencies = [
  "chrono",
  "flutter_rust_bridge",
  "futures-util",
+ "jni",
  "log",
  "reqwest",
+ "rustls-platform-verifier",
  "tokio",
  "tokio-util",
 ]
